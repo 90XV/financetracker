@@ -41,6 +41,7 @@ In this repo, I took the time to understand the use of `async/await` and `try/ca
 All notes are written in my [notes.md](notes.md) file.
 
 ## Packages to install
-```npx expo install @react-native-async-storage/async-storage
+```
+npx expo install @react-native-async-storage/async-storage
 ```
 For saving data locally.
